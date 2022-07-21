@@ -8,11 +8,11 @@ La Escuela de Ingeniería de la Pontificia Universidad Católica de Chile cuenta
 
 ## Instalación software
 
-El sistema operativo del HPC es linux. Desafortunadamente, un usuario normal no cuenta con permisos de administrador para poder utilizar el gestor de paquetes apt-get. Por lo tanto, la instalación de cada software requiere compilación desde el código de fuente.
+El sistema operativo del HPC es linux. Desafortunadamente, un usuario normal no cuenta con permisos de administrador para poder utilizar el gestor de paquetes apt-get. Por lo tanto, la instalación de cada software requiere compilación desde el código de fuente. Los siguientes pasos se deben ejecutar en una consola conectada vía SSH al HPC:
 
 ### Pre-requisitos OpenFOAM
-* open-mpi:
-* Descarga el archivo .tar.gz desde https://www.open-mpi.org/software/ompi/v4.1/, con un comando similar a
-`wget https://www.open-mpi.org/software/ompi/v4.1/`
-
+#### open-mpi:
+* Descargar el archivo .tar.gz desde https://www.open-mpi.org/software/ompi/v4.1/, con un comando similar a
+`wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.4.tar.gz`
+* Seguir las siguientes instrucciones: https://www.open-mpi.org/faq/?category=building
 
