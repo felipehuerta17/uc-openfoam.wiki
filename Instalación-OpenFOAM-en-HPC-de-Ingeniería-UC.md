@@ -14,5 +14,8 @@ El sistema operativo del HPC es linux. Desafortunadamente, un usuario normal no 
 #### open-mpi:
 * Descargar el archivo .tar.gz desde https://www.open-mpi.org/software/ompi/v4.1/, con un comando similar a
 `wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.4.tar.gz`
-* Seguir las siguientes instrucciones: https://www.open-mpi.org/faq/?category=building
-
+* 
+* Descomprimir el archivo descargado utilizando 
+`tar -xvf https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.4.tar.gz`
+*
+Seguir las siguientes [instrucciones de la página OpenMPI](https://www.open-mpi.org/faq/?category=building)
