@@ -11,11 +11,23 @@ La Escuela de Ingeniería de la Pontificia Universidad Católica de Chile cuenta
 El sistema operativo del HPC es linux. Desafortunadamente, un usuario normal no cuenta con permisos de administrador para poder utilizar el gestor de paquetes apt-get. Por lo tanto, la instalación de cada software requiere compilación desde el código de fuente. Los siguientes pasos se deben ejecutar en una consola conectada vía SSH al HPC:
 
 ### Pre-requisitos OpenFOAM
+
 #### open-mpi:
 * Descargar el archivo .tar.gz desde https://www.open-mpi.org/software/ompi/v4.1/, con un comando similar a
 `wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.4.tar.gz`
 * 
 * Descomprimir el archivo descargado utilizando 
 `tar -xvf https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.4.tar.gz`
-*
-Seguir las siguientes [instrucciones de la página OpenMPI](https://www.open-mpi.org/faq/?category=building)
+* Seguir las siguientes [instrucciones de la página OpenMPI](https://www.open-mpi.org/faq/?category=building)
+* Instrucciones y apoyo adicional se puede encontrar en la [página de la Universidad de Granada para compilar mpi](https://lsi2.ugr.es/jmantas/ppr/ayuda/datos/instalaciones/Instalacion_OpenMPI.pdf)
+
+## cmake
+* Descargar [cmake](https://cmake.org/download/)
+* Leer las instrucciones en el README para compilar
+* Notar que aquí se debe ejecutar /bootstrap --prefix="$HOME/local"
+
+## boost
+* Descargar código de fuente de [boost](https://boostorg.jfrog.io/artifactory/main/release/1.79.0/source/)
+* 
+
+## FFTW - Fast Fourier Transform Libraries
