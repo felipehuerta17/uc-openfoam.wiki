@@ -31,3 +31,6 @@ El sistema operativo del HPC es linux. Desafortunadamente, un usuario normal no 
 * 
 
 ## FFTW - Fast Fourier Transform Libraries
+* No pude instalar estos paquetes y al final no fueron necesarios para los solvers que utilizo
+
+## OpenFOAM
